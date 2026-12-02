@@ -6,4 +6,3 @@ class Account:
 if __name__ == '__main__':
     acc = Account(10)
     acc.deposit(10)
-
